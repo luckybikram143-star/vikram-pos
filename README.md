@@ -1,0 +1,2 @@
+# DeepAI Code Snippet
+A [project](https://livecodes.io/?x=https://github.com/luckybikram143-star/vikram-pos/tree/gh-pages/src) created by [luckybikram143-star](https://github.com/luckybikram143-star) on [LiveCodes](https://livecodes.io).
